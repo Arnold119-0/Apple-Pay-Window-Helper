@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>WindowHelper</string>
+<key>CFBundleDisplayName</key><string>Apple Pay Window Helper 2.3.0</string>
+<key>CFBundleIdentifier</key><string>io.github.Arnold119-0.WindowHelper.AX.Safari23</string>
+<key>CFBundleIconFile</key><string>WindowHelper.icns</string>
+<key>CFBundleExecutable</key><string>WindowHelper</string>
+<key>CFBundleShortVersionString</key><string>2.3.0</string>
+<key>CFBundleVersion</key><string>9</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSUIElement</key><false/>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

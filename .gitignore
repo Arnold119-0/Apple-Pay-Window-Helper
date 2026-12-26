@@ -28,4 +28,4 @@ pending-position.json
 *.mov
 *.mp4
 *.zip
-!builds/DotPause-*-macOS-arm64.zip
+!builds/Apple-Pay-Window-Helper-*-macOS-arm64.zip
