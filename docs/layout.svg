@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 484" width="1080" height="484" role="img" aria-labelledby="t d">
+  <title id="t">Measured window edges · 实测窗口边界</title>
+  <desc id="d">A horizontal slice across the desktop after the move. The visible part of the transparent panel occupies x 0 to 489. Safari occupies x 499 to 1512. The 10 point gap did not restore Touch ID.</desc>
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M0 0V10" stroke="#77c3b3" stroke-width="2" opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="484" rx="16" fill="#f3f6fa"/>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" fill="#102938">
+    <text x="36" y="45" font-size="26" font-weight="700">After the move · 窗口移位后</text>
+    <text x="1044" y="44" text-anchor="end" font-size="17" fill="#495e70">Horizontal scale · 水平比例  /  1,512 pt</text>
+    <g stroke="#536979" stroke-width="1.6" fill="none">
+      <path d="M36 126v-8m0 4h1008m0-4v8"/>
+      <path d="M362 136v-25l-29-27h-27M368.667 136v-25l29-27H426"/>
+    </g>
+    <g font-size="18" font-weight="600">
+      <text x="299" y="90" text-anchor="end">x = 489 pt</text>
+      <text x="433" y="90">x = 499 pt</text>
+    </g>
+    <rect x="36" y="136" width="326" height="183" fill="#cef1e9"/>
+    <rect x="36" y="136" width="326" height="183" fill="url(#hatch)"/>
+    <rect x="362" y="136" width="6.667" height="183" fill="#f8a632"/>
+    <rect x="368.667" y="136" width="675.333" height="183" fill="#193c59"/>
+    <g text-anchor="middle">
+      <text x="199" y="202" font-size="21" font-weight="650" fill="#135448">Dot overlay</text>
+      <text x="199" y="232" font-size="18" fill="#135448">透明浮窗的屏内部分</text>
+      <text x="199" y="274" font-size="22" fill="#135448">489 pt</text>
+      <text x="706" y="202" font-size="21" font-weight="650" fill="#fff">Safari</text>
+      <text x="706" y="232" font-size="18" fill="#c4dfef">Window width · 窗口宽度</text>
+      <text x="706" y="274" font-size="22" fill="#fff">1,013 pt</text>
+    </g>
+    <path d="M365.333 319v35h33" stroke="#ae6000" stroke-width="2" fill="none"/>
+    <text x="411" y="360" font-size="21" fill="#844700" font-weight="650">Gap · 间距  10 pt = 20 px @2×</text>
+    <path d="M36 391H1044" stroke="#c8d3de"/>
+    <text x="36" y="425" font-size="18">PassKit still reported occlusion. The Touch ID prompt was absent.</text>
+    <text x="36" y="456" font-size="18">系统仍报告付款界面被遮挡，触控 ID 提示未出现。</text>
+  </g>
+</svg>
