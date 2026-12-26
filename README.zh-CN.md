@@ -1,6 +1,6 @@
 # Apple Pay 窗口助手
 
-[English](README.md) · [双语复现报告](docs/REPORT.md#中文) · [全部 16 个版本](versions/README.md) · [Codex App 官方问题 #66446](https://github.com/openai/codex/issues/66446)
+[English](README.md) · [双语复现报告](docs/REPORT.md#中文) · [全部 16 个版本](versions/README.md) · [Codex App 官方问题 #66446](https://github.com/openai/codex/issues/66446) · [本次实测评论](https://github.com/openai/codex/issues/66446#issuecomment-8087971411)
 
 在 Mac 上使用 Safari 时，Apple Pay 有时能显示卡片和金额，「正在处理」消失后，底部却没有「用触控 ID 支付」。我们发现，这个现象和 ChatGPT 桌面宠物 Dot 的显示状态有关，于是写了这个 Swift 工具，观察宠物窗口和 Safari 的位置会怎样影响付款提示。
 

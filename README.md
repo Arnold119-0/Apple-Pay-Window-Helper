@@ -1,6 +1,6 @@
 # Apple Pay Window Helper · Apple Pay 窗口助手
 
-[简体中文](README.zh-CN.md) · [Reproduction / 复现报告](docs/REPORT.md) · [All 16 versions / 全部版本](versions/README.md) · [Codex App issue #66446](https://github.com/openai/codex/issues/66446)
+[简体中文](README.zh-CN.md) · [Reproduction / 复现报告](docs/REPORT.md) · [All 16 versions / 全部版本](versions/README.md) · [Codex App issue #66446](https://github.com/openai/codex/issues/66446) · [Our test results / 本次反馈](https://github.com/openai/codex/issues/66446#issuecomment-8087971411)
 
 A macOS experiment for a specific Safari symptom. With ChatGPT’s floating pet **Dot** visible, Apple Pay can show the card and total, finish loading and leave the fingerprint area blank. This project measures the overlay, moves it out of the way and checks what happens when you cancel.
 

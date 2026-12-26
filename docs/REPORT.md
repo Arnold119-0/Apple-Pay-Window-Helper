@@ -1,7 +1,7 @@
 # When the Apple Pay sheet loses its Touch ID prompt
 # Apple Pay 弹窗为什么没有指纹提示？
 
-[English](#english) · [简体中文](#中文) · [Project / 项目主页](../README.md) · [openai/codex #66446](https://github.com/openai/codex/issues/66446)
+[English](#english) · [简体中文](#中文) · [Project / 项目主页](../README.md) · [openai/codex #66446](https://github.com/openai/codex/issues/66446) · [Test comment / 实测评论](https://github.com/openai/codex/issues/66446#issuecomment-8087971411)
 
 ## English
 
